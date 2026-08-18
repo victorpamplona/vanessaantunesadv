@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /LEIA-ME.txt
+
+# Adicione aqui o sitemap depois de definir o domínio final do site.
