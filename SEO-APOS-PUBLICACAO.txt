@@ -1,7 +1,0 @@
-CHECKLIST FINAL DE SEO
-
-1. Defina o domínio final do site antes de publicar o sitemap.xml e, se desejar, substitua os links canônicos relativos por URLs absolutas.
-2. Cadastre o domínio no Google Search Console e envie o sitemap.xml.
-3. Verifique HTTPS, Core Web Vitals e indexação após o primeiro deploy.
-4. Confirme todos os dados profissionais (nome, OAB, cidade, telefone e redes sociais) antes da publicação.
-5. O conteúdo do site deve permanecer informativo, verdadeiro, sóbrio e compatível com as regras da OAB.

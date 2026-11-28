@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-Disallow: /LEIA-ME.txt
-Disallow: /SEO-APOS-PUBLICACAO.txt
